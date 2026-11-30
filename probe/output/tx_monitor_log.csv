@@ -620,3 +620,6 @@ curl: (28) Connection timed out afte"
 2026-11-30 00:12,172.174.144.71,Dulles Town Center,AS8075 Microsoft Corporation,drilling-permits-daily,200,
 2026-11-30 00:12,172.174.144.71,Dulles Town Center,AS8075 Microsoft Corporation,completions-nightly,200,
 2026-11-30 00:12,172.174.144.71,Dulles Town Center,AS8075 Microsoft Corporation,p5-organization,200,
+2026-11-30 08:20,20.14.214.61,Boydton,AS8075 Microsoft Corporation,drilling-permits-daily,200,
+2026-11-30 08:20,20.14.214.61,Boydton,AS8075 Microsoft Corporation,completions-nightly,200,
+2026-11-30 08:20,20.14.214.61,Boydton,AS8075 Microsoft Corporation,p5-organization,200,
