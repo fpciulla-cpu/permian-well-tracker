@@ -695,3 +695,6 @@ curl: (28) Connection timed out afte"
 2026-12-14 14:00,4.242.45.30,Moses Lake,AS8075 Microsoft Corporation,drilling-permits-daily,200,
 2026-12-14 14:00,4.242.45.30,Moses Lake,AS8075 Microsoft Corporation,completions-nightly,200,
 2026-12-14 14:00,4.242.45.30,Moses Lake,AS8075 Microsoft Corporation,p5-organization,200,
+2026-12-15 11:26,20.169.0.226,Phoenix,AS8075 Microsoft Corporation,drilling-permits-daily,200,
+2026-12-15 11:26,20.169.0.226,Phoenix,AS8075 Microsoft Corporation,completions-nightly,200,
+2026-12-15 11:26,20.169.0.226,Phoenix,AS8075 Microsoft Corporation,p5-organization,200,
