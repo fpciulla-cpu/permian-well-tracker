@@ -722,3 +722,6 @@ curl: (28) Connection timed out afte"
 2026-12-18 05:20,135.232.118.57,Boydton,AS8075 Microsoft Corporation,drilling-permits-daily,200,
 2026-12-18 05:20,135.232.118.57,Boydton,AS8075 Microsoft Corporation,completions-nightly,200,
 2026-12-18 05:20,135.232.118.57,Boydton,AS8075 Microsoft Corporation,p5-organization,200,
+2026-12-18 12:42,172.182.211.27,Phoenix,AS8075 Microsoft Corporation,drilling-permits-daily,200,
+2026-12-18 12:42,172.182.211.27,Phoenix,AS8075 Microsoft Corporation,completions-nightly,200,
+2026-12-18 12:42,172.182.211.27,Phoenix,AS8075 Microsoft Corporation,p5-organization,200,
