@@ -749,3 +749,6 @@ curl: (28) Connection timed out afte"
 2026-12-20 08:08,48.214.54.49,Boydton,AS8075 Microsoft Corporation,drilling-permits-daily,000,curl: (35) Send failure: Broken pipe
 2026-12-20 08:08,48.214.54.49,Boydton,AS8075 Microsoft Corporation,completions-nightly,000,curl: (35) Send failure: Broken pipe
 2026-12-20 08:08,48.214.54.49,Boydton,AS8075 Microsoft Corporation,p5-organization,000,curl: (35) Send failure: Broken pipe
+2026-12-20 14:32,20.171.123.130,Phoenix,AS8075 Microsoft Corporation,drilling-permits-daily,000,curl: (7) Failed to connect to mft.rrc.texas.gov port 443 after 172 ms: Could not connect to server
+2026-12-20 14:32,20.171.123.130,Phoenix,AS8075 Microsoft Corporation,completions-nightly,000,curl: (7) Failed to connect to mft.rrc.texas.gov port 443 after 82 ms: Could not connect to server
+2026-12-20 14:32,20.171.123.130,Phoenix,AS8075 Microsoft Corporation,p5-organization,000,curl: (7) Failed to connect to mft.rrc.texas.gov port 443 after 166 ms: Could not connect to server
