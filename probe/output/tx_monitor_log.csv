@@ -770,3 +770,6 @@ curl: (28) Connection timed out afte"
 2026-12-22 06:42,40.124.154.97,San Antonio,AS8075 Microsoft Corporation,drilling-permits-daily,200,
 2026-12-22 06:42,40.124.154.97,San Antonio,AS8075 Microsoft Corporation,completions-nightly,200,
 2026-12-22 06:42,40.124.154.97,San Antonio,AS8075 Microsoft Corporation,p5-organization,200,
+2026-12-22 15:52,134.33.81.177,Phoenix,AS8075 Microsoft Corporation,drilling-permits-daily,200,
+2026-12-22 15:52,134.33.81.177,Phoenix,AS8075 Microsoft Corporation,completions-nightly,200,
+2026-12-22 15:52,134.33.81.177,Phoenix,AS8075 Microsoft Corporation,p5-organization,200,
