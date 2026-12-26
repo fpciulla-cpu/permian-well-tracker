@@ -818,3 +818,6 @@ curl: (28) Connection timed out afte"
 2026-12-26 18:51,20.80.79.7,Des Moines,AS8075 Microsoft Corporation,drilling-permits-daily,000,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
 2026-12-26 18:51,20.80.79.7,Des Moines,AS8075 Microsoft Corporation,completions-nightly,000,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
 2026-12-26 18:51,20.80.79.7,Des Moines,AS8075 Microsoft Corporation,p5-organization,000,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-26 23:40,20.40.234.212,Des Moines,AS8075 Microsoft Corporation,drilling-permits-daily,000,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-26 23:40,20.40.234.212,Des Moines,AS8075 Microsoft Corporation,completions-nightly,000,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-26 23:40,20.40.234.212,Des Moines,AS8075 Microsoft Corporation,p5-organization,000,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
