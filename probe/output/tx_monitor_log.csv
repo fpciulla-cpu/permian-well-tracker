@@ -866,3 +866,6 @@ curl: (28) Connection timed out afte"
 2026-12-31 01:03,13.71.236.244,Cheyenne,AS8075 Microsoft Corporation,drilling-permits-daily,200,
 2026-12-31 01:03,13.71.236.244,Cheyenne,AS8075 Microsoft Corporation,completions-nightly,200,
 2026-12-31 01:03,13.71.236.244,Cheyenne,AS8075 Microsoft Corporation,p5-organization,200,
+2026-12-31 09:24,130.131.93.151,Chicago,AS8075 Microsoft Corporation,drilling-permits-daily,200,
+2026-12-31 09:24,130.131.93.151,Chicago,AS8075 Microsoft Corporation,completions-nightly,200,
+2026-12-31 09:24,130.131.93.151,Chicago,AS8075 Microsoft Corporation,p5-organization,200,
